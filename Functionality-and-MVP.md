@@ -5,4 +5,5 @@
 ### 4) User's can create pins and place them on specific areas of the map overlay where the crime occurred.
 * Pins compose of images that users upload, a description of the crime/vandalism, and a latitude/longitude location tag.
 ### 5) Image uploading hosted by AWS
-### 6) "Heatmap" view where areas with more pins will show a darker red color than areas with less pins.
+### 6) Ability to comment on pins
+### 7) Search/filter by type of crime
